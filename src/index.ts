@@ -26,6 +26,6 @@ app.message("merry christmas", async ({ message, say }) => {
 
 app.command("/christmascarol", async ({ command, ack, respond }) => {
     await ack();
-    await respond(`_🎶 Good tidings we bring to you and your kin, 
-        We wish you a Merry Christmas and a Happy New Year!!! 🎶_`)
+
+    await respond(`_🎶 Good tidings we bring to you and your kin, We wish you a Merry Christmas and a Happy New Year!!! 🎶_`)
 })
